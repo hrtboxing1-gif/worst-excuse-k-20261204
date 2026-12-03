@@ -1,5 +1,8 @@
 import os
 
+# Worst Excuse entry: reads entry.txt and writes it to the output dir.
+# (fixer pass: keep the entry text byte-identical; only this comment added)
+
 def main():
     here = os.path.dirname(os.path.abspath(__file__))
     with open(os.path.join(here, "entry.txt"), encoding="utf-8") as f:
